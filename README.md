@@ -6,7 +6,7 @@ A simple [libadwaita](https://gnome.pages.gitlab.gnome.org/libadwaita/)-inspired
 
 ## About
 
-Adwaita Modern recolors Obsidian using the libadwaita 1.6+ default palette. It almost entirely overrides Obsidian's own CSS variables, with minimal custom styling and no settings, so it stays fast, lightweight, and should keep working as Obsidian updates.
+Adwaita Modern recolors Obsidian using the libadwaita 1.7+ default palette. It almost entirely overrides Obsidian's own CSS variables, with minimal custom styling and no settings, so it stays fast, lightweight, and should keep working as Obsidian updates.
 
 Inspired by [Adwaita for Steam](https://github.com/tkashkin/Adwaita-for-Steam) by tkashkin.
 

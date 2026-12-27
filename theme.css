@@ -3,7 +3,7 @@
                              -------
           A libadwaita-inspired theme for Obsidian by mogpduck
 
-  Colors follow the libadwaita 1.6+ defaults:
+  Colors follow the libadwaita 1.7+ defaults:
   https://gnome.pages.gitlab.gnome.org/libadwaita/doc/main/css-variables.html
 
   Mostly Obsidian's own CSS variables are overridden. The accent
@@ -21,9 +21,10 @@ body {
   --font-text-theme: "Adwaita Sans", "Adwaita Sans Text", Cantarell, Inter, system-ui, sans-serif;
   --font-monospace-theme: "Adwaita Mono", "Source Code Pro", monospace;
 
-  --input-radius: 6px;
-  --button-radius: 6px;
+  --input-radius: 9px;  /* buttons follow this */
   --radius-l: 12px;
+  --modal-radius: 15px;
+  --menu-radius: 15px;
 
   --nav-item-background-active: color-mix(in srgb, var(--color-accent) 50%, transparent);
   --icon-color-active: var(--color-accent);
