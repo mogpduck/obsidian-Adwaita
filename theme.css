@@ -65,6 +65,13 @@ body:not(.is-phone) .vertical-tab-nav-item.is-active,
   --input-shadow: none;
   --input-shadow-hover: none;
 
+  /* Filled buttons, since shadows are off */
+  --interactive-normal: var(--color-base-25);
+  --interactive-hover: var(--color-base-30);
+
+  /* Highlights derive from --color-yellow since Obsidian 1.16 */
+  --highlight-background-yellow: color-mix(in srgb, #f8e45c 60%, transparent);
+
   --color-red-rgb: 192, 28, 40;
   --color-red: #c01c28;
   --color-orange-rgb: 230, 97, 0;
